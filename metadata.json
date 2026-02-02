@@ -1,0 +1,8 @@
+{
+  "name": "Senal Dharmasiri - Academic Portfolio",
+  "description": "A professional academic CV and portfolio website for Senal Dharmasiri, featuring research highlights, publications, and an interactive AI assistant to explore his work.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
